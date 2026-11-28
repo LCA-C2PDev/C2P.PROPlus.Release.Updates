@@ -13,7 +13,7 @@ This repository hosts release metadata for `Call2Prayer.PROPlus` application upd
 - current preview tag: `preview-v2026.11.27.1`
 - current preview package asset: `C2P.PROPlus.Update.v2026.11.27.1.zip`
 - the separately distributed full installer remains at v2026.9.6.1
-- Stable `2026.11.27.1` adds permanent monthly JSON audit logs, daily continuity entries, and crash recovery. It promotes the exact validated Preview ZIP without rebuilding it; the package's internal informational version therefore retains its Preview build label.
+- Stable `2026.11.27.1` adds permanent monthly JSON audit logs, daily continuity entries, and crash recovery. It is rebuilt from the validated source with the internal informational version `v2026.11.27 - Stable Build 26112701`.
 - Preview and Stable channels remain separate
 
 ## Structure
@@ -28,6 +28,8 @@ releases/
     C2P.PROPlus.Update.v2026.11.27.1.sha256.txt
     C2P.PROPlus.Update.v2026.11.27.1.validation-report.json
     C2P.PROPlus.ReleaseNotes.v2026.11.27.1.md
+    C2P.PROPlus.Update.v2026.11.27.1.stable.json
+    C2P.PROPlus.Update.v2026.11.27.1.stable.sha256.txt
     C2P.PROPlus.Update.v2026.11.27.1.stable.release.json
     C2P.PROPlus.StableReleaseNotes.v2026.11.27.1.md
   v2026.11.4.1/

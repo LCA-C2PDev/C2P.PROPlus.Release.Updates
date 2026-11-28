@@ -2,10 +2,10 @@
 
 ## 2026.11.27.1-stable
 
-- promoted the validated `2026.11.27.1` Preview ZIP to the Stable application update channel
-- published the same package under tag `v2026.11.27.1` and retained Preview tag `preview-v2026.11.27.1`
-- Stable package SHA-256: `4805A4D5F615B267BEF3CD4140A01CF527682A8CA50521F1062C63AEE7032B34`
-- the ZIP was not rebuilt, so its internal informational version remains `v2026.11.27 - Preview Build 26112701`
+- rebuilt the validated `2026.11.27.1` source with Stable informational version `v2026.11.27 - Stable Build 26112701`
+- published the Stable package under tag `v2026.11.27.1` and retained Preview tag `preview-v2026.11.27.1`
+- Stable package SHA-256: `B9A07C87A775E5DD5714CBC45F68C086CECE7FBA8FEF0A315FCAC94D133156FD`
+- package compatibility validation passed using the published updater CLI
 - the separately distributed full installer remains at v2026.9.6.1
 
 ## 2026.10.25.1-preview

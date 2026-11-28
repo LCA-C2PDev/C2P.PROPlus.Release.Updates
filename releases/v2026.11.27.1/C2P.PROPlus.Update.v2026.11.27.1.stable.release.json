@@ -5,7 +5,7 @@
   "version": "2026.11.27.1",
   "tag": "v2026.11.27.1",
   "packageAsset": "C2P.PROPlus.Update.v2026.11.27.1.zip",
-  "packageSha256": "4805A4D5F615B267BEF3CD4140A01CF527682A8CA50521F1062C63AEE7032B34",
-  "informationalVersion": "v2026.11.27 - Preview Build 26112701",
+  "packageSha256": "B9A07C87A775E5DD5714CBC45F68C086CECE7FBA8FEF0A315FCAC94D133156FD",
+  "informationalVersion": "v2026.11.27 - Stable Build 26112701",
   "releaseNotesPath": "releases/v2026.11.27.1/C2P.PROPlus.StableReleaseNotes.v2026.11.27.1.md"
 }
