@@ -5,15 +5,15 @@ This repository hosts release metadata for `Call2Prayer.PROPlus` application upd
 ## Current Status
 
 - stable channel is active
-- Major Stable 2026.10.20.1 corrects MP3 playlist progression, adds Scheduler PAUSE/PLAY/STOP and confirmed CANCEL CURRENT EVENT, and promotes the Dhuhr/Asr prayer-offset refinements
-- current stable version: `2026.10.20.1` (Major Stable)
-- current stable tag: `v2026.10.20.1`
-- current stable package asset: `C2P.PROPlus.Update.v2026.10.20.1.zip`
+- Stable 2026.11.27.1 promotes the validated audit-log Preview package to the production update channel
+- current stable version: `2026.11.27.1`
+- current stable tag: `v2026.11.27.1`
+- current stable package asset: `C2P.PROPlus.Update.v2026.11.27.1.zip`
 - current preview version: `2026.11.27.1`
 - current preview tag: `preview-v2026.11.27.1`
 - current preview package asset: `C2P.PROPlus.Update.v2026.11.27.1.zip`
 - the separately distributed full installer remains at v2026.9.6.1
-- Preview `2026.11.27.1` adds permanent monthly JSON audit logs, daily continuity entries, and crash recovery. It builds on Preview `2026.11.4.1`.
+- Stable `2026.11.27.1` adds permanent monthly JSON audit logs, daily continuity entries, and crash recovery. It promotes the exact validated Preview ZIP without rebuilding it; the package's internal informational version therefore retains its Preview build label.
 - Preview and Stable channels remain separate
 
 ## Structure
@@ -28,6 +28,8 @@ releases/
     C2P.PROPlus.Update.v2026.11.27.1.sha256.txt
     C2P.PROPlus.Update.v2026.11.27.1.validation-report.json
     C2P.PROPlus.ReleaseNotes.v2026.11.27.1.md
+    C2P.PROPlus.Update.v2026.11.27.1.stable.release.json
+    C2P.PROPlus.StableReleaseNotes.v2026.11.27.1.md
   v2026.11.4.1/
     C2P.PROPlus.Update.v2026.11.4.1.json
     C2P.PROPlus.Update.v2026.11.4.1.release.json
