@@ -1,0 +1,18 @@
+{
+  "version": "2026.12.10.1",
+  "sourceCommit": "8e4afaba0f20bb58372fa97563f60dd02c7924dd",
+  "packageSha256": "BA8D5E16C09C097829BAAA977B877E1A9C65F23653A6B55ACBC6AEDFBA24FCA6",
+  "releaseType": "stable",
+  "formatting": "Blocked by SDK build-host environment",
+  "packageSizeBytes": 76605226,
+  "sourceRepository": "LCA-C2PDev/Call2Prayer.PROPlus",
+  "manualUiValidation": "Operator reported passed",
+  "automatedTests": {
+    "skipped": 0,
+    "scope": "SchedulerRepeatDay; pre-version-bump run",
+    "failed": 0,
+    "configuration": "Debug",
+    "passed": 12
+  },
+  "packageCompatibility": "Passed with freshly published updater; previously distributed updater not tested"
+}

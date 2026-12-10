@@ -5,15 +5,15 @@ This repository hosts release metadata for `Call2Prayer.PROPlus` application upd
 ## Current Status
 
 - stable channel is active
-- Stable 2026.11.27.1 promotes the validated audit-log Preview package to the production update channel
-- current stable version: `2026.11.27.1`
-- current stable tag: `v2026.11.27.1`
-- current stable package asset: `C2P.PROPlus.Update.v2026.11.27.1.zip`
+- Stable 2026.12.10.1 adds Scheduler Repeat Throughout Day with finite bounds, conflict review, and independent series generation
+- current stable version: `2026.12.10.1`
+- current stable tag: `v2026.12.10.1`
+- current stable package asset: `C2P.PROPlus.Update.v2026.12.10.1.zip`
 - current preview version: `2026.11.27.1`
 - current preview tag: `preview-v2026.11.27.1`
 - current preview package asset: `C2P.PROPlus.Update.v2026.11.27.1.zip`
 - the separately distributed full installer remains at v2026.9.6.1
-- Stable `2026.11.27.1` adds permanent monthly JSON audit logs, daily continuity entries, and crash recovery. It is rebuilt from the validated source with the internal informational version `v2026.11.27 - Stable Build 26112701`.
+- Stable `2026.12.10.1` adds Scheduler Repeat Throughout Day and retains the existing audit-log behavior. It is rebuilt from the validated source with the internal informational version `v2026.12.10 - Stable Build 26121001`.
 - Preview and Stable channels remain separate
 
 ## Structure
@@ -22,16 +22,12 @@ This repository hosts release metadata for `Call2Prayer.PROPlus` application upd
 releases/
   latest-stable.json
   latest-preview.json
-  v2026.11.27.1/
-    C2P.PROPlus.Update.v2026.11.27.1.json
-    C2P.PROPlus.Update.v2026.11.27.1.release.json
-    C2P.PROPlus.Update.v2026.11.27.1.sha256.txt
-    C2P.PROPlus.Update.v2026.11.27.1.validation-report.json
-    C2P.PROPlus.ReleaseNotes.v2026.11.27.1.md
-    C2P.PROPlus.Update.v2026.11.27.1.stable.json
-    C2P.PROPlus.Update.v2026.11.27.1.stable.sha256.txt
-    C2P.PROPlus.Update.v2026.11.27.1.stable.release.json
-    C2P.PROPlus.StableReleaseNotes.v2026.11.27.1.md
+  v2026.12.10.1/
+    C2P.PROPlus.Update.v2026.12.10.1.validation-report.json
+    C2P.PROPlus.Update.v2026.12.10.1.stable.json
+    C2P.PROPlus.Update.v2026.12.10.1.stable.sha256.txt
+    C2P.PROPlus.Update.v2026.12.10.1.stable.release.json
+    C2P.PROPlus.StableReleaseNotes.v2026.12.10.1.md
   v2026.11.4.1/
     C2P.PROPlus.Update.v2026.11.4.1.json
     C2P.PROPlus.Update.v2026.11.4.1.release.json
