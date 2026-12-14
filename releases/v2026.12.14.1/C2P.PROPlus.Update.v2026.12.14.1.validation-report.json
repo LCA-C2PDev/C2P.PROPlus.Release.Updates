@@ -1,0 +1,18 @@
+{
+  "version": "2026.12.14.1",
+  "sourceCommit": "ffadf5128dd614bf1ffb9bb42ddf7430ae53deed",
+  "packageSha256": "4B91E88145D3BCCBBB1D79BBD88945C21309EED11A889B3D3A85D6A1F1999F39",
+  "releaseType": "stable",
+  "formatting": "Restricted logging checks passed. Solution baseline violations remain.",
+  "packageSizeBytes": 76628450,
+  "sourceRepository": "LCA-C2PDev/Call2Prayer.PROPlus",
+  "manualUiValidation": "Physical relay, Windows sign-in and isolated playback remain unverified.",
+  "automatedTests": {
+    "passed": 303,
+    "failed": 0,
+    "configuration": "Debug",
+    "skipped": 1,
+    "scope": "Full solution"
+  },
+  "packageCompatibility": "Passed via freshly published updater DLL validate-package --no-ui"
+}

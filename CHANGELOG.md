@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.14.1-stable
+
+- Added structured incident reporting, recurrence summaries and workspace diagnostics.
+- Source commit ffadf5128dd614bf1ffb9bb42ddf7430ae53deed
+- Package SHA-256 4B91E88145D3BCCBBB1D79BBD88945C21309EED11A889B3D3A85D6A1F1999F39
+
 ## 2026.11.27.1-stable
 
 - rebuilt the validated `2026.11.27.1` source with Stable informational version `v2026.11.27 - Stable Build 26112701`
