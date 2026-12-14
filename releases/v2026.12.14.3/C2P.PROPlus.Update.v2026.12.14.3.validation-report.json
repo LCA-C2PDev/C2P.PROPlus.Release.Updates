@@ -1,0 +1,12 @@
+{
+  "version": "2026.12.14.3",
+  "sourceBaseline": "ffadf5128dd614bf1ffb9bb42ddf7430ae53deed",
+  "sourcePatchSha256": "5BF586E65B2F39120BBD1460258D0CABDA6563908BBD3997C7BE32EDD07C01A2",
+  "releaseType": "preview",
+  "packageSha256": "806D74EFFD940B38C8E0BC75791546DC00A097D8DF3C92D8E86295E52A6AE5CF",
+  "packageSizeBytes": 76628451,
+  "updaterAsset": "C2P.PROPlus.Updater.v2026.12.14.3.win-x64.zip",
+  "updaterSha256": "0C1349110A65C9A9379B1D20543A06790F6389E358AC7053FDA985FB49786A7B",
+  "packageCompatibility": "Validated by previous and new updater, including new component over a copy of Preview 2026.12.14.2",
+  "manualUiValidation": "Pending"
+}

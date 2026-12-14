@@ -2,10 +2,10 @@
   "channel": "preview",
   "published": true,
   "product": "Call2Prayer.PROPlus",
-  "version": "2026.12.14.2",
-  "tag": "preview-v2026.12.14.2",
-  "packageAsset": "C2P.PROPlus.Update.v2026.12.14.2.zip",
-  "manifestPath": "releases/v2026.12.14.2/C2P.PROPlus.Update.v2026.12.14.2.release.json",
-  "releaseNotesPath": "releases/v2026.12.14.2/C2P.PROPlus.ReleaseNotes.v2026.12.14.2.md",
-  "message": "Preview 2026.12.14.2 is a download progress test. Download and verify only. Installation is unnecessary."
+  "version": "2026.12.14.3",
+  "tag": "preview-v2026.12.14.3",
+  "packageAsset": "C2P.PROPlus.Update.v2026.12.14.3.zip",
+  "manifestPath": "releases/v2026.12.14.3/C2P.PROPlus.Update.v2026.12.14.3.release.json",
+  "releaseNotesPath": "releases/v2026.12.14.3/C2P.PROPlus.ReleaseNotes.v2026.12.14.3.md",
+  "message": "Preview 2026.12.14.3 tests installation progress. Install the separate updater component first. See release notes."
 }

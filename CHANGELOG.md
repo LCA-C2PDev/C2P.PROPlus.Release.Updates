@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.14.3-preview
+
+- Added a separate win-x64 updater component with file-based installation progress and a version-only application package for testing.
+
 ## 2026.12.14.2-preview
 
 - Version-only download progress test based on Stable 2026.12.14.1. SHA-256 F33E358EE884F874205D61189C0E5E576CEE4E2106609CFAE9F851FA56F30138
