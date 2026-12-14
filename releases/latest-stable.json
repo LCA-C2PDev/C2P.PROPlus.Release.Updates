@@ -1,11 +1,11 @@
 {
   "channel": "stable",
   "published": true,
-  "version": "2026.12.14.1",
-  "tag": "v2026.12.14.1",
-  "packageAsset": "C2P.PROPlus.Update.v2026.12.14.1.zip",
+  "version": "2026.12.14.4",
+  "tag": "v2026.12.14.4",
+  "packageAsset": "C2P.PROPlus.Update.v2026.12.14.4.zip",
   "product": "Call2Prayer.PROPlus",
-  "manifestPath": "releases/v2026.12.14.1/C2P.PROPlus.Update.v2026.12.14.1.stable.release.json",
-  "releaseNotesPath": "releases/v2026.12.14.1/C2P.PROPlus.StableReleaseNotes.v2026.12.14.1.md",
-  "message": "Call2Prayer PROPlus 2026.12.14.1 Stable adds structured incident logging, repeat summaries and workspace diagnostics."
+  "manifestPath": "releases/v2026.12.14.4/C2P.PROPlus.Update.v2026.12.14.4.stable.release.json",
+  "releaseNotesPath": "releases/v2026.12.14.4/C2P.PROPlus.StableReleaseNotes.v2026.12.14.4.md",
+  "message": "Stable 2026.12.14.4 is available. Installation progress requires the separate updater component. See release notes."
 }

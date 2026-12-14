@@ -1,0 +1,11 @@
+{
+  "schema": "C2P.PROPlus.ReleaseUpdate/v1",
+  "channel": "stable",
+  "product": "Call2Prayer.PROPlus",
+  "version": "2026.12.14.4",
+  "tag": "v2026.12.14.4",
+  "packageAsset": "C2P.PROPlus.Update.v2026.12.14.4.zip",
+  "packageSha256": "AA80CCA62B893A873AC184628A9EFF282BEA7B9FB14CB1CB0955F5D5E2E27E1E",
+  "informationalVersion": "v2026.12.14 - Stable Build 26121404",
+  "releaseNotesPath": "releases/v2026.12.14.4/C2P.PROPlus.StableReleaseNotes.v2026.12.14.4.md"
+}

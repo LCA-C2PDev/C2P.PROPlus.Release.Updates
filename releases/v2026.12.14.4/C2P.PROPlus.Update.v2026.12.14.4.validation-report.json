@@ -1,0 +1,17 @@
+{
+  "version": "2026.12.14.4",
+  "sourceCommit": "95d67683d98be1f1aa5974c9bebedd68352996a7",
+  "releaseType": "stable",
+  "packageSha256": "AA80CCA62B893A873AC184628A9EFF282BEA7B9FB14CB1CB0955F5D5E2E27E1E",
+  "packageSizeBytes": 76628458,
+  "updaterAsset": "C2P.PROPlus.Updater.v2026.12.14.4.win-x64.zip",
+  "updaterSha256": "59B968025DCBF658AFEDA6C2061EEA6A7E06FBB6110F670817CB4743E02C47EC",
+  "packageCompatibility": "Passed current and previous Stable updater validation and separate component overlay on 2026.12.14.1",
+  "manualUiValidation": "Operator confirmed Preview 2026.12.14.3 installation progress",
+  "automatedTests": {
+    "failed": 0,
+    "scope": "Full solution",
+    "passed": 303,
+    "skipped": 1
+  }
+}

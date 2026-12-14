@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.14.4-stable
+
+- Published the installation progress correction as a separate win-x64 updater alongside the app ZIP. See [installation steps](releases/v2026.12.14.4/C2P.PROPlus.StableReleaseNotes.v2026.12.14.4.md).
+
 ## 2026.12.14.3-preview
 
 - Added a separate win-x64 updater component with file-based installation progress and a version-only application package for testing.

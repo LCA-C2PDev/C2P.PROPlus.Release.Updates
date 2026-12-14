@@ -4,16 +4,14 @@ This repository hosts release metadata for `Call2Prayer.PROPlus` application upd
 
 ## Current Status
 
-- stable channel is active
-- Stable 2026.12.14.1 adds structured daily incident records and recurrence summaries. Informational version v2026.12.14 - Stable Build 26121401.
-- current stable version: `2026.12.14.1`
-- current stable tag: `v2026.12.14.1`
-- current stable package asset: `C2P.PROPlus.Update.v2026.12.14.1.zip`
+- Stable installation progress requires the separate updater component. See [instructions](releases/v2026.12.14.4/C2P.PROPlus.StableReleaseNotes.v2026.12.14.4.md).
+- current stable version: `2026.12.14.4`
+- current stable tag: `v2026.12.14.4`
+- current stable package asset: `C2P.PROPlus.Update.v2026.12.14.4.zip`
 - current preview version: `2026.12.14.3`
 - current preview tag: `preview-v2026.12.14.3`
 - current preview package asset: `C2P.PROPlus.Update.v2026.12.14.3.zip`
 - the separately distributed full installer remains at v2026.9.6.1
-- Stable 2026.12.14.1 adds structured daily incident records and recurrence summaries. Informational version v2026.12.14 - Stable Build 26121401.
 - Preview and Stable channels remain separate
 
 ## Structure
@@ -22,6 +20,9 @@ This repository hosts release metadata for `Call2Prayer.PROPlus` application upd
 releases/
   latest-stable.json
   latest-preview.json
+  v2026.12.14.4/
+    C2P.PROPlus.Update.v2026.12.14.4.stable.release.json
+    C2P.PROPlus.StableReleaseNotes.v2026.12.14.4.md
   v2026.12.14.3/
     C2P.PROPlus.Update.v2026.12.14.3.release.json
     C2P.PROPlus.ReleaseNotes.v2026.12.14.3.md
