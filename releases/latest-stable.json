@@ -1,11 +1,11 @@
 {
   "channel": "stable",
   "published": true,
-  "version": "2026.12.14.4",
-  "tag": "v2026.12.14.4",
-  "packageAsset": "C2P.PROPlus.Update.v2026.12.14.4.zip",
+  "version": "2026.12.16.1",
+  "tag": "v2026.12.16.1",
+  "packageAsset": "C2P.PROPlus.Update.v2026.12.16.1.zip",
   "product": "Call2Prayer.PROPlus",
-  "manifestPath": "releases/v2026.12.14.4/C2P.PROPlus.Update.v2026.12.14.4.stable.release.json",
-  "releaseNotesPath": "releases/v2026.12.14.4/C2P.PROPlus.StableReleaseNotes.v2026.12.14.4.md",
-  "message": "Stable 2026.12.14.4 is available. Installation progress requires the separate updater component. See release notes."
+  "manifestPath": "releases/v2026.12.16.1/C2P.PROPlus.Update.v2026.12.16.1.stable.release.json",
+  "releaseNotesPath": "releases/v2026.12.16.1/C2P.PROPlus.StableReleaseNotes.v2026.12.16.1.md",
+  "message": "Stable 2026.12.16.1 adds pending activation recovery and temporary file cleanup."
 }
