@@ -1,9 +1,9 @@
 {
   "version": "2026.12.16.1",
-  "sourceCommit": "45c656fb26800cf04f08852bd19465e2877ce28e",
+  "sourceCommit": "90bc4852265c17a4b4ba5d9aef68179e5e49c544",
   "releaseType": "stable",
-  "packageSha256": "6A93EF98BED3308A6A45BD2B8E54796D97E8F56F45709413D740F1CC2BCE4034",
-  "packageSizeBytes": 76753012,
+  "packageSha256": "407749869882047EF3D22818482D97F252CD233F5EB6EB8A5C9EFF139EC2CB3D",
+  "packageSizeBytes": 76753021,
   "updaterAsset": "C2P.PROPlus.Updater.v2026.12.16.1.win-x64.zip",
   "updaterSha256": "72B3E223E8F3ADAA6178B62DFA0281D7DCC770487FBC3451F01C33E4EEC28AC3",
   "packageCompatibility": "Passed 2026.12.16.1 updater validate-package",
@@ -11,6 +11,7 @@
   "automatedTests": {
     "failed": 0,
     "skipped": 1,
-    "passed": 311
+    "passed": 311,
+    "sourceCommit": "45c656fb26800cf04f08852bd19465e2877ce28e"
   }
 }

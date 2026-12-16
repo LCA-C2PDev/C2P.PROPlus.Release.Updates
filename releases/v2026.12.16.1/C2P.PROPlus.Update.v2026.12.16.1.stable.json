@@ -6,7 +6,7 @@
   "informationalVersion": "v2026.12.16 - Stable Build 26121601",
   "minimumSupportedVersion": "2026.4.14.2",
   "requiresFullInstaller": false,
-  "createdUtc": "2026-12-16T08:03:21.2242725+00:00",
+  "createdUtc": "2026-12-16T08:26:37.3190700+00:00",
   "entryRoot": "files",
   "mainExecutable": "Call2Prayer.PROPlus.exe",
   "files": [
@@ -48,7 +48,7 @@
     },
     {
       "relativePath": "Call2Prayer.PROPlus.dll",
-      "sha256": "5962E711FA8C7334EAFE829FAE554E3C900A8E4B683F6E98E213C6167FAF2E5E",
+      "sha256": "EECA408F54590CD3CC61BEE27E504A5D326122D4DE2D5223DA89D1A0EE060C81",
       "sizeBytes": 3686912,
       "isCritical": true
     },
